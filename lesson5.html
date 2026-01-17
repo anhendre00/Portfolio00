@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lesson 5 | Digital Logic System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Lesson 5: Digital Logic System</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="skills.html">Skills</a>
+        <a href="lessons.html">Lessons</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- INTRODUCTION -->
+    <section class="content-box">
+        <h2>🔌 Digital Logic System</h2>
+        <p>
+            A Digital Logic System is a system that processes data using binary values
+            (0 and 1). It is the foundation of computers and digital devices, where
+            logical decisions are made using logic gates and Boolean algebra.
+        </p>
+    </section>
+
+    <!-- OBJECTIVES -->
+    <section class="content-box">
+        <h2>🎯 Lesson Objectives</h2>
+        <ul class="center-list">
+            <li>Explain the concept of digital logic systems</li>
+            <li>Understand Boolean algebra and Boolean expressions</li>
+            <li>Identify different types of logic gates</li>
+            <li>Analyze truth tables and Boolean functions</li>
+        </ul>
+    </section>
+
+    <!-- BOOLEAN ALGEBRA -->
+    <section class="content-box">
+        <h2>🧮 Boolean Algebra</h2>
+        <p>
+            Boolean Algebra is a branch of mathematics developed by George Boole.
+            It uses only two values: 1 (TRUE) and 0 (FALSE).
+            This algebra is used to design and analyze digital circuits.
+        </p>
+    </section>
+
+    <!-- BOOLEAN EXPRESSIONS -->
+    <section class="content-box">
+        <h2>📝 Boolean Expressions</h2>
+        <p>
+            A Boolean expression is a mathematical expression that uses Boolean variables
+            and logic operators.
+        </p>
+        <p><strong>Examples:</strong></p>
+        <ul class="center-list">
+            <li>F = A · B (AND)</li>
+            <li>F = A + B (OR)</li>
+            <li>F = A' (NOT)</li>
+        </ul>
+    </section>
+
+    <!-- AND GATE -->
+    <section class="content-box">
+        <h2>🔗 AND Gate</h2>
+        <p>
+            The AND gate produces an output of 1 only when all inputs are 1.
+        </p>
+        <p><strong>Boolean Expression:</strong> F = A · B</p>
+        <p><strong>Truth Table:</strong></p>
+        <ul class="center-list">
+            <li>0 AND 0 = 0</li>
+            <li>0 AND 1 = 0</li>
+            <li>1 AND 0 = 0</li>
+            <li>1 AND 1 = 1</li>
+        </ul>
+    </section>
+
+    <!-- OR GATE -->
+    <section class="content-box">
+        <h2>➕ OR Gate</h2>
+        <p>
+            The OR gate produces an output of 1 if at least one input is 1.
+        </p>
+        <p><strong>Boolean Expression:</strong> F = A + B</p>
+        <p><strong>Truth Table:</strong></p>
+        <ul class="center-list">
+            <li>0 OR 0 = 0</li>
+            <li>0 OR 1 = 1</li>
+            <li>1 OR 0 = 1</li>
+            <li>1 OR 1 = 1</li>
+        </ul>
+    </section>
+
+    <!-- NOT GATE -->
+    <section class="content-box">
+        <h2>🔄 NOT Gate</h2>
+        <p>
+            The NOT gate inverts the input value.
+        </p>
+        <p><strong>Boolean Expression:</strong> F = A'</p>
+        <p><strong>Truth Table:</strong></p>
+        <ul class="center-list">
+            <li>NOT 0 = 1</li>
+            <li>NOT 1 = 0</li>
+        </ul>
+    </section>
+
+    <!-- NAND GATE -->
+    <section class="content-box">
+        <h2>🚫 NAND Gate</h2>
+        <p>
+            The NAND gate is the inverse of the AND gate.
+            It outputs 0 only when all inputs are 1.
+        </p>
+        <p><strong>Boolean Expression:</strong> F = (A · B)' </p>
+        <ul class="center-list">
+            <li>1 NAND 1 = 0</li>
+            <li>All other input combinations = 1</li>
+        </ul>
+    </section>
+
+    <!-- NOR GATE -->
+    <section class="content-box">
+        <h2>🚫 NOR Gate</h2>
+        <p>
+            The NOR gate is the inverse of the OR gate.
+            It outputs 1 only when all inputs are 0.
+        </p>
+        <p><strong>Boolean Expression:</strong> F = (A + B)' </p>
+        <ul class="center-list">
+            <li>0 NOR 0 = 1</li>
+            <li>All other input combinations = 0</li>
+        </ul>
+    </section>
+
+    <!-- XOR GATE -->
+    <section class="content-box">
+        <h2>🔀 XOR Gate</h2>
+        <p>
+            The XOR (Exclusive OR) gate outputs 1 only when the inputs are different.
+        </p>
+        <p><strong>Boolean Expression:</strong> F = A ⊕ B</p>
+        <ul class="center-list">
+            <li>0 XOR 0 = 0</li>
+            <li>0 XOR 1 = 1</li>
+            <li>1 XOR 0 = 1</li>
+            <li>1 XOR 1 = 0</li>
+        </ul>
+    </section>
+
+    <!-- BOOLEAN FUNCTION -->
+    <section class="content-box">
+        <h2>📐 Boolean Function</h2>
+        <p>
+            A Boolean function describes the relationship between binary inputs
+            and output using Boolean expressions.
+        </p>
+        <ul class="center-list">
+            <li>F(A,B) = A · B</li>
+            <li>F(A,B) = A + B'</li>
+        </ul>
+    </section>
+
+    <!-- IMPORTANCE -->
+    <section class="content-box">
+        <h2>⭐ Importance of Digital Logic Systems</h2>
+        <ul class="center-list">
+            <li>Basis of computer hardware design</li>
+            <li>Used in processors, memory, and control units</li>
+            <li>Essential in electronics and engineering fields</li>
+            <li>Supports automation and digital technologies</li>
+        </ul>
+    </section>
+
+    <!-- REFERENCES -->
+    <section class="content-box">
+        <h2>📚 References</h2>
+        <ul class="center-list">
+            <li>M. Morris Mano – Digital Design</li>
+            <li>Computer Organization and Architecture – Lecture Notes</li>
+            <li>Open Educational Resources on Logic Gates</li>
+        </ul>
+    </section>
+
+    <!-- NAVIGATION -->
+    <div class="lesson-navigation">
+        <a href="lessons.html" class="back-button">
+            ← Back to Lesson Gallery
+        </a>
+        <a href="lesson6.html" class="back-button">
+            Next Lesson →
+        </a>
+    </div>
+
+</main>
+
+<footer>
+    © 2026 Henry D. Antonio. All rights reserved.
+</footer>
+
+</body>
+</html>

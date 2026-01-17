@@ -1,0 +1,652 @@
+/* ========================== GLOBAL RESET & FONT ========================*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* BODY */
+
+body {
+    background: linear-gradient(135deg, #f2f2f2, #e0e0e0);
+    color: #111;
+    min-height: 100vh;
+}
+
+/* HEADER & NAVIGATION */
+
+header {
+    background: #ffffff;
+    padding: 25px 10px;
+    text-align: center;
+    border-bottom: 1px solid #ccc;
+}
+
+header h1 {
+    font-size: 2rem;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+nav a {
+    color: #333;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 600;
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #000;
+    left: 0;
+    bottom: -6px;
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* CLEAN NAVIGATION HOVER  */
+.nav-link {
+    position: relative;
+    color: var(--dark);
+    text-decoration: none;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background-color: currentColor;
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* MAIN LAYOUT */
+
+main {
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 45px;
+}
+
+/* GLOBAL CONTENT BOX (ALL PAGES) */
+
+.content-box {
+    width: 100%;
+    max-width: 750px;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.content-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.content-box h2 {
+    font-size: 1.7rem;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+/* COLOR SCHEME */
+
+:root {
+    --primary: #2b2e4a;
+    --secondary: #e84545;
+    --accent: #903749;
+    --light: #f5f5f5;
+    --dark: #1b1b2f;
+}
+
+/* ANIMATIONS */
+
+.fade-up {
+    animation: fadeUp 1s ease forwards;
+    opacity: 0;
+}
+
+.fade-down {
+    animation: fadeDown 1s ease forwards;
+    opacity: 0;
+}
+
+.delay-1 { animation-delay: 0.3s; }
+.delay-2 { animation-delay: 0.6s; }
+.delay-3 { animation-delay: 0.9s; }
+.delay-4 { animation-delay: 1.2s; }
+
+@keyframes fadeUp {
+    from { transform: translateY(25px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeDown {
+    from { transform: translateY(-25px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* PROFILE SECTION (HOME) */
+
+.profile-section {
+    text-align: center;
+    padding: 40px 20px;
+    background: #ffffff;
+    border-radius: 22px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 620px;
+}
+
+.profile-section img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #333;
+    margin-bottom: 15px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.profile-section img:hover {
+    transform: scale(1.08) rotate(1deg);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+.profile-section h2 {
+    font-size: 1.9rem;
+    letter-spacing: 1px;
+    color: var(--primary);
+}
+
+.subtitle {
+    margin-top: 10px;
+    font-size: 1rem;
+    color: var(--accent);
+    font-weight: 500;
+}
+
+/* MOTTO */
+
+.motto-text {
+    font-style: italic;
+    font-size: 1.2rem;
+    color: var(--secondary);
+}
+
+/* FUN FACTS */
+
+.fun-facts {
+    list-style: disc;
+    padding-left: 40px;
+    text-align: left;
+}
+
+.fun-facts li {
+    margin: 10px 0;
+    font-weight: 500;
+}
+
+
+
+
+
+
+
+
+
+
+/* ------------------------------------------------------------------------------------------------------------------ */
+
+
+
+
+
+/* ============================ SKILLS PAGE (CLEAN & PROFESSIONALL) ================= */
+
+/* TITLES */
+.center-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* SKILL CONTAINER (BOX) */
+.skill-box {
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+.skill-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+}
+
+/* SKILL ITEM */
+.skill {
+    margin: 20px 0;
+    text-align: left;
+}
+.skill p {
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+/* SKILL BAR */
+.bar {
+    width: 100%;
+    height: 14px;
+    background-color: #e0e0e0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* SKILL FILL */
+.fill {
+    height: 100%;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #2b2e4a, #903749);
+    width: 0; /* initial width for animation */
+    transition: background 0.4s ease, transform 0.4s ease;
+}
+
+/* ANIMATED SKILL LEVELS */
+.fill.html {
+    animation: fillHTML 1.5s ease forwards;
+}
+
+.fill.cpp {
+    animation: fillCPP 1.5s ease forwards;
+}
+
+.fill.css {
+    animation: fillCSS 1.5s ease forwards;
+}
+
+.fill.js {
+    animation: fillJS 1.5s ease forwards;
+}
+
+/* KEYFRAMES FOR EACH SKILL */
+@keyframes fillHTML {
+    from { width: 0; }
+    to { width: 85%; }
+}
+
+@keyframes fillCPP {
+    from { width: 0; }
+    to   { width: 75%; } /* adjust skill level if needed */
+}
+
+@keyframes fillCSS {
+    from { width: 0; }
+    to { width: 85%; }
+}
+
+@keyframes fillJS {
+    from { width: 0; }
+    to { width: 65%; }
+}
+
+/* HOVER EFFECT ON SKILL FILL */
+.fill:hover {
+    background: linear-gradient(90deg, #e84545, #ff2e63);
+    transform: scaleX(1.05);
+}
+
+/* LISTS (SOFT SKILLS & HOBBIES) */
+.center-list {
+    list-style: disc;
+    padding-left: 40px;
+    text-align: left;
+}
+
+.center-list li {
+    margin: 10px 0;
+    font-weight: 500;
+    padding: 6px 0;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.center-list li:hover {
+    transform: translateX(6px);
+    color: #2b2e4a;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #111;
+    color: #f5f5f5;
+    font-size: 0.95rem;
+    margin-top: 40px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .content-box,
+    .profile-section {
+        padding: 30px 22px;
+    }
+}
+
+
+
+
+/* ------------------------------------------------------------------------------------------------------------------------  */
+
+
+
+
+
+
+/*  ============================ LESSONS PAGE IMPROVEMENTS ================ */
+
+.lesson-gallery {
+    animation: fadeIn 0.8s ease forwards;
+}
+
+/* Lesson list layout */
+.lesson-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    align-items: center;
+    margin-top: 25px;
+}
+
+/* Lesson card style */
+.lesson-card {
+    text-decoration: none;
+    color: #111;
+    background: #f5f5f5;
+    padding: 18px 25px;
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+    border-radius: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    position: relative;
+    overflow: hidden;
+    /* subtle shadow for default state */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.35s ease, box-shadow 0.35s ease, background 0.35s ease;
+}
+
+/* Hover underline effect */
+.lesson-card::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background: #111;
+    transition: width 0.3s ease, left 0.3s ease;
+}
+
+.lesson-card:hover::after {
+    width: 100%;
+    left: 0;
+}
+
+/* Lift effect on hover (enhanced for visibility) */
+.lesson-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    /* stronger shadow with subtle spread for contrast */
+    box-shadow: 0 20px 45px rgba(0,0,0,0.18);
+    background: #fefefe; /* slightly brighter for hover highlight */
+}
+
+/* Small text inside lesson 8 */
+.lesson-card small {
+    font-weight: 400;
+    font-size: 0.85rem;
+    color: #555;
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* ========================= FINAL LESSON PAGE ENHANCEMENTS ========================= */
+
+/* Improve section hierarchy */
+.content-box h2 {
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #e0e0e0;
+    letter-spacing: 0.5px;
+}
+
+.content-box h3 {
+    margin-top: 22px;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+/* Improve readability of lists */
+.center-list {
+    line-height: 1.7;
+}
+
+.center-list li {
+    margin-bottom: 6px;
+}
+
+/* Lesson navigation buttons (Back & Next) */
+.lesson-navigation {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.lesson-navigation .back-button {
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    background: #111;
+    color: #fff;
+    font-weight: 600;
+    transition: background 0.3s ease, transform 0.25s ease;
+}
+
+.lesson-navigation .back-button:hover {
+    background: #333;
+    transform: translateY(-3px);
+}
+
+/* References section formatting */
+.content-box ul li {
+    word-break: break-word;
+}
+
+.content-box ul li em {
+    font-style: italic;
+}
+
+/* Subtle lesson hover polish */
+.content-box {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.content-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 38px rgba(0, 0, 0, 0.15);
+}
+
+
+/* --------------------------------------------------------------------------------------------------------------------*/
+
+/* ========================= CONTACT PAGE ========================= */
+
+/* Fade-up animations */
+.fade-up {
+    opacity: 0;
+    transform: translateY(25px);
+    animation: fadeUp 0.8s ease forwards;
+}
+
+.delay-1 { animation-delay: 0.3s; }
+.delay-2 { animation-delay: 0.6s; }
+.delay-3 { animation-delay: 0.9s; }
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(25px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* CONTACT BOXES (Info & Form) */
+.contact-info,
+.contact-form {
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.contact-info:hover,
+.contact-form:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 38px rgba(0,0,0,0.15);
+}
+
+/* Contact links with blue base color */
+.contact-link {
+    color: #1a73e8; /* Blue color for links */
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+    transition: transform 0.2s ease, text-shadow 0.25s ease;
+}
+
+/* Subtle hover: lift + soft shadow underline */
+.contact-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: currentColor; /* same blue */
+    left: 0;
+    bottom: -2px;
+    transition: width 0.3s ease;
+}
+
+.contact-link:hover {
+    transform: translateY(-2px); /* slight lift */
+    text-shadow: 0 1px 3px rgba(0,0,0,0.15); /* subtle glow */
+}
+
+.contact-link:hover::after {
+    width: 100%; /* underline expands */
+}
+
+/* FORM STYLES */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form input,
+form textarea {
+    padding: 12px 15px;
+    font-size: 1rem;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+    transition: border 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 6px rgba(43,46,74,0.25);
+    transform: scale(1.02);
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+form button {
+    margin-top: 10px;
+    padding: 12px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    background: var(--primary);
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+form button:hover {
+    background: var(--secondary);
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Centering & Heading */
+.contact-info.center-text,
+.contact-form.center-text {
+    text-align: center;
+}
+
+
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #111;
+    color: #f5f5f5;
+    font-size: 0.95rem;
+    margin-top: 40px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .contact-info,
+    .contact-form {
+        padding: 25px 20px;
+    }
+
+    form input,
+    form textarea,
+    form button {
+        font-size: 0.95rem;
+    }
+}
